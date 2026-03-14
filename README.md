@@ -85,7 +85,42 @@ location, you should see most of the same files and directories.
 
 Can you see all the same files and directories?
 
+## cd
+
+As we have discussed the command line has the concept of a working or current
+directory, this is displayed in the prompt (the `~` character means `HOME`)
+and can also be discovered with `pwd`. Every command that uses files will,
+unless you tell it otherwise, use the current directory as the base. So when
+we list the files using `ls` we are listing the files in the current
+directory. It is also possible to list files in directories "underneath" the
+current directory:
+
+    ls Desktop
+
+The above command will list all the files on your desktop.
+
+To change the current directory, we can use the command `cd`:
+
+    cd Desktop
+
+Now the prompt will change so show something like this:
+
+    User@DESKTOP-999999 MSYSGIT ~/Desktop
+    $ _
+
+This prompt tells us that we are currently in the Desktop subdirectory of
+HOME. If you use the `ls` command notice that the files you see are the same
+as when you listed files from the HOME (or `~`) directory and added
+`Desktop`.
+
+Moving around the file system like this is often called "navigating" the
+filesystem so when you hear someone say "navigate to X" they are saying
+change your working directory (current directory) to X.
+
 ## mkdir
+
+For this next command we are going to make a folder, make sure you know
+where you are before making the folder :-)
 
 This command will make a directory, be careful with spaces! Most programmers
 will avoid using spaces, **especially in file and directory names** it makes
@@ -101,19 +136,73 @@ that folder:
 
     mkdir <your user name>.github.io
 
+You can check now in the graphical file manager that a new folder has
+appeared with the name entered above.
+
 Then "go into" the directory:
 
     cd <your user name>.github.io
 
 ## git init
 
+Git is a distributed version control system, for more detail on what that
+means please ask your LLM of choice or Wikipedia as it is a bit out of
+scope for this tutorial.
+
+`git init` will initialise the repository in the current directory:
+
+    git init .
+
+The dot here means "this directory".
+
 ## git add
+
+The `git add` command is used to stage the files we want to put into our
+repository. Stage, in this case, means prepare. Unfortunately we do not have
+any files yet to put into our repository.
+
+## Basic HTML File
+
+Now we need a basic HTML file, the below is the most basic HTML5 file that
+I can think of, it contains all the basic components of a web page but will
+certainly not look so pretty.
+
+    <!DOCTYPE html>
+    <html>
+    <head>
+    <meta charset="utf-8" />
+    <title>Basic HTML Page</title>
+    </head>
+    <body>
+    <h1>Heading 1</h1>
+    <p>Paragraph</p>
+    </body>
+    </html>
+
+Put this in a file called "index.html" the name of the file is important and
+in Windows often the file extension is hidden. Check that the above is a
+PLAIN TEXT document (encoded in UTF-8 if applicable) and saved with the
+extension `.html`.
+
+***TODO: Might be useful to make a video of this***
 
 ## git commit
 
 ## git log
 
 ## GitHub Account Setup
+
+Github needs to know that your computer can be trusted to upload (or `push`)
+the contents of your repository to your user account. To do this we need to
+create a trust relationship between GitHub and your computer.
+
+This is a good place to ask an LLM how to do something, a prompt to get some
+detailed instructions might be:
+
+***How do I create an SSH public private key pair on my computer using Git
+for Windows and then add the public part to my GitHub account so that I can
+push the contents of my repository to GitHub? I wish to use the Git Bash
+command line to do this, give me step by step instructions.***
 
 ## git push
 
