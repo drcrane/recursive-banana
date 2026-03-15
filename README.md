@@ -32,7 +32,7 @@ names, it will probably not lie to you.
 
 If you have just started bash you should see something like this:
 
-    User@DESKTOP-999999 MSYSGIT ~
+    User@DESKTOP-999999 MINGW64 ~
     $ _
 
 This is the console and BASH is waiting for you to type a command. The
@@ -40,7 +40,7 @@ prompt gives you some important information:
 
     User <- This is your username
     DESKTOP-999999 <- this is the name of your computer
-    MSYSGIT <- you can ignore this bit for now!
+    MINGW64 <- you can ignore this bit for now!
     ~ <- this is the current directory (shortened)
 
 The `~` for the current directory is short-hand for your HOME directory
@@ -56,11 +56,11 @@ simply means write it to the console.
 
 Try it and you should see something like this:
 
-    User@DESKTOP-999999 MSYSGIT ~
+    User@DESKTOP-999999 MINGW64 ~
     $ pwd
     /c/Users/User
 
-    User@DESKTOP-999999 MSYSGIT ~
+    User@DESKTOP-999999 MINGW64 ~
     $ _
 
 The output is the **PATH** to the current directory.
@@ -105,7 +105,7 @@ To change the current directory, we can use the command `cd`:
 
 Now the prompt will change so show something like this:
 
-    User@DESKTOP-999999 MSYSGIT ~/Desktop
+    User@DESKTOP-999999 MINGW64 ~/Desktop
     $ _
 
 This prompt tells us that we are currently in the Desktop subdirectory of
